@@ -2,24 +2,53 @@
 # Python / Virtual Environment
 # -----------------------------
 venv/
+.venv/
+env/
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # -----------------------------
 # YOLO / ML Generated Outputs
 # -----------------------------
 runs/
 *.pt
+*.onnx
+*.engine
+
+# -----------------------------
+# Dataset / Generated Images
+# -----------------------------
+snapshots/
+captures/
+recordings/
+*.jpg
+*.jpeg
+*.png
+
+# (allow demo images if you want)
+!images/demo.png
 
 # -----------------------------
 # Videos (too large for GitHub)
 # -----------------------------
 *.mp4
+*.avi
+*.mov
 
 # -----------------------------
 # Jupyter / IDE Junk
 # -----------------------------
 .ipynb_checkpoints/
 .vscode/
+.idea/
+
+# -----------------------------
+# Logs / Temp Files
+# -----------------------------
+*.log
+*.tmp
 
 # -----------------------------
 # OS Junk
